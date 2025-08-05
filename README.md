@@ -33,9 +33,7 @@ Welcome to **QueenBeeBot**, a stylish and interactive rule-based chatbot designe
 
 ## 🖼️ Preview
 
-![QueenBeeBot UI Screenshot](https://dummyimage.com/600x400/ffde59/000&text=QueenBeeBot+Preview)
-
----
+D:\queenbee bot
 
 ## 🚀 Getting Started
 
@@ -71,7 +69,8 @@ QueenBeeBot/
 ├── style.css       # Styling (Bee theme)
 └── script.js       # Chat logic (rule-based)
 📸 Screenshots
-Chat View	Input Area
+
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/936a1e7e-13de-449f-ab38-7f20b4f913ca" />
 
 🙋‍♀️ Author
 Mahmooda Firdose
